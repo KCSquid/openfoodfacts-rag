@@ -1,0 +1,30 @@
+{
+  "user_profile": {
+    "identity": "Maria Lopez",
+    "dietary_preferences": {
+      "regime": "Balanced",
+      "avoid_ingredients": [
+        "Gluten",
+        "Barley",
+        "Rye"
+      ],
+      "lifestyle": "Vegetarian"
+    },
+    "medical_constraints": {
+      "allergies": [
+        "Tree nuts"
+      ],
+      "intolerances": [
+        "Gluten"
+      ],
+      "conditions": [
+        "Celiac disease"
+      ]
+    },
+    "nutritional_targets": {
+      "daily_sodium_limit_mg": 1800,
+      "sugar_limit_g_per_serving": 8,
+      "min_protein_per_serving_g": 12
+    }
+  }
+}
